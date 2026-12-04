@@ -212,9 +212,11 @@
     var total = 0;
     TYPE_ORDER.forEach(function (k) { total += (scores[k] || 0); });
     if (!total) total = 1;
-    var rows = TYPE_ORDER.slice().sort(function (a, b) {
-      return (scores[b] || 0) - (scores[a] || 0);
-    });
+    var rows = TYPE_ORDER.slice()
+      .filter(function (k) { return k === winnerKey || (scores[k] || 0) > 0; })
+      .sort(function (a, b) {
+        return (scores[b] || 0) - (scores[a] || 0);
+      });
     return rows.map(function (k) {
       var pct = Math.round(((scores[k] || 0) / total) * 100);
       var name = esc(RESULTS[k].name);
