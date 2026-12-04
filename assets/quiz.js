@@ -208,22 +208,28 @@
     return best;
   }
 
-  function bar(key) {
-    var max = 1;
-    TYPE_ORDER.forEach(function (k) { if (scores[k] > max) max = scores[k]; });
-    var pct = Math.round(((scores[key] || 0) / max) * 100);
-    return pct;
+  function distribution(winnerKey) {
+    var total = 0;
+    TYPE_ORDER.forEach(function (k) { total += (scores[k] || 0); });
+    if (!total) total = 1;
+    var rows = TYPE_ORDER.slice().sort(function (a, b) {
+      return (scores[b] || 0) - (scores[a] || 0);
+    });
+    return rows.map(function (k) {
+      var pct = Math.round(((scores[k] || 0) / total) * 100);
+      var name = esc(RESULTS[k].name);
+      return "<li>" + (k === winnerKey ? "<strong>" + name + "</strong>" : name) + " " + pct + "%</li>";
+    }).join("");
   }
 
   function renderResult() {
     var key = winner();
     var r = RESULTS[key];
     var others = TYPE_ORDER.filter(function (k) { return k !== key && (scores[k] || 0) > 0; });
-    var fit = others.map(function (k) {
-      return '<li>' + esc(RESULTS[k].name) + " " + bar(k) + "%</li>";
-    }).join("");
+    var fit = distribution(key);
     var fitBlock = others.length
-      ? '<div class="r-block"><h3>다른 방식 적합도</h3><ul class="r-list cons">' + fit + "</ul></div>"
+      ? '<div class="r-block"><h3>답변 분포</h3><ul class="r-list cons">' + fit + "</ul>" +
+        '<p class="quiz-hint" style="margin:8px 0 0">가장 높은 비중의 방식이 진단 결과입니다.</p></div>'
       : "";
     root.innerHTML =
       '<div class="quiz-card">' +
