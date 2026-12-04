@@ -5,16 +5,8 @@
   <link>https://crownsandonote.github.io/</link>
   <description>두 아이를 키우며 직접 써보고, 공식 자료로 확인한 육아·살림·가전 비교·나들이 정보를 정리합니다.</description>
   <language>ko</language>
-  <lastBuildDate>Fri, 04 Dec 2026 22:38:08 +0900</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 22:48:11 +0900</lastBuildDate>
   <atom:link href="https://crownsandonote.github.io/feed.xml" rel="self" type="application/rss+xml"/>
-  <item>
-    <title>2026 부산 다자녀 가정 혜택 총정리: 교육지원포인트 30만 원 신청부터 가족사랑카드까지</title>
-    <link>https://crownsandonote.github.io/posts/2026/12/busan-multichild-benefits/</link>
-    <guid isPermaLink="true">https://crownsandonote.github.io/posts/2026/12/busan-multichild-benefits/</guid>
-    <pubDate>Fri, 04 Dec 2026 08:00:00 +0900</pubDate>
-    <category>육아·지원금 정보</category>
-    <description>신청 마감이 2026년 12월 11일 오후 6시인 부산 다자녀 교육지원포인트. 자격 조건, 동백전 신청 순서, 사용처와 소멸일, 그리고 가족사랑카드로 받는 주차·교통·문화 혜택까지 공식 공고 기준으로 정리했습니다.</description>
-  </item>
   <item>
     <title>2026~2027 영유아 지원금 총정리: 부모급여·아동수당·첫만남이용권·보육료·유아학비</title>
     <link>https://crownsandonote.github.io/posts/2026/12/childcare-benefits-2026-2027/</link>
@@ -22,6 +14,14 @@
     <pubDate>Fri, 04 Dec 2026 08:00:00 +0900</pubDate>
     <category>육아·지원금 정보</category>
     <description>아이 나이별로 받을 수 있는 지원금을 한 표로 정리했습니다. 부모급여 월 100만·50만 원, 2026년 9세 미만으로 확대된 아동수당, 첫만남이용권 200만·300만 원, 2026년 보육료 단가와 유아학비(공립 20만·사립 40만 원), 2027학년도 유치원 입학 일정과 어린이집 입소대기까지 공식 자료로 확인했습니다.</description>
+  </item>
+  <item>
+    <title>2026 부산 다자녀 가정 혜택 총정리: 교육지원포인트 30만 원 신청부터 가족사랑카드까지</title>
+    <link>https://crownsandonote.github.io/posts/2026/12/busan-multichild-benefits/</link>
+    <guid isPermaLink="true">https://crownsandonote.github.io/posts/2026/12/busan-multichild-benefits/</guid>
+    <pubDate>Fri, 04 Dec 2026 08:00:00 +0900</pubDate>
+    <category>육아·지원금 정보</category>
+    <description>신청 마감이 2026년 12월 11일 오후 6시인 부산 다자녀 교육지원포인트. 자격 조건, 동백전 신청 순서, 사용처와 소멸일, 그리고 가족사랑카드로 받는 주차·교통·문화 혜택까지 공식 공고 기준으로 정리했습니다.</description>
   </item>
   <item>
     <title>겨울 가습기·공기청정기 고르는 기준: 소비자원 시험 결과로 본 가습량·유지비·소음</title>
