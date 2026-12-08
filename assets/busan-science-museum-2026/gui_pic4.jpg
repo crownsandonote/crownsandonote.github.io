@@ -1,0 +1,29 @@
+
+<!doctype html>
+<html lang="ko">
+	<head>
+		<meta charset="UTF-8">
+		<title>국립부산과학관</title>
+		<link type="text/css" rel="stylesheet" href="/_Css/webfont.css" />
+		<link type="text/css" rel="stylesheet" href="/_Css/common.css" />
+		<link type="text/css" rel="stylesheet" href="/_Css/style.default.css" />
+		<style>
+			html, body, body * {font-family: 'Noto Sans KR';}
+		</style>
+	</head>
+	<body>
+		<div class="msg-wrap error">
+			<p class="tit">서비스 이용에 불편을 드려 죄송합니다..</p>
+			<div class="msgBox">
+				<span>잘못된 주소입력, 주소변경, 주소삭제로 접근이 안되시거나,</span>
+				<span>예기치 못한 에러가 발생하여 해당 페이지로 접근이 불가능합니다.</span>
+				<span>빠른 시간내로 정상 서비스 하겠습니다.</span>
+			</div>
+			<p class="info-ex01">궁금한 사항이 있으시면 아래의 연락처로 문의 주시기 바랍니다.</p>
+			<p class="tel">1422-23</p>
+			<div class="btnBox">
+				<a class="bw-btn" href="#n" onclick="javascript:history.back();"><span>이전페이지로 돌아가기</span></a>
+			</div>
+		</div>
+	</body>
+</html>
