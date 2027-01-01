@@ -5,7 +5,7 @@
   <link>https://crownsandonote.github.io/</link>
   <description>두 아이를 키우며 직접 써보고, 공식 자료로 확인한 육아·살림·가전 비교·나들이 정보를 정리합니다.</description>
   <language>ko</language>
-  <lastBuildDate>Thu, 31 Dec 2026 07:59:19 +0900</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 08:01:41 +0900</lastBuildDate>
   <atom:link href="https://crownsandonote.github.io/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>2026~2027 영유아 지원금 총정리: 부모급여·아동수당·첫만남이용권·보육료·유아학비</title>
@@ -14,6 +14,14 @@
     <pubDate>Fri, 04 Dec 2026 08:00:00 +0900</pubDate>
     <category>육아·지원금 정보</category>
     <description>아이 나이별로 받을 수 있는 지원금을 한 표로 정리했습니다. 부모급여 월 100만·50만 원, 2026년 9세 미만으로 확대된 아동수당, 첫만남이용권 200만·300만 원, 2026년 보육료 단가와 유아학비(공립 20만·사립 40만 원), 2027학년도 유치원 입학 일정과 어린이집 입소대기까지 공식 자료로 확인했습니다.</description>
+  </item>
+  <item>
+    <title>아이 겨울 장갑·넥워머·핫팩 안전 기준 가이드: KC 인증·끈 길이·저온화상 온도 한눈에</title>
+    <link>https://crownsandonote.github.io/posts/2027/01/kids-winter-gloves-neckwarmer-hotpack-safety/</link>
+    <guid isPermaLink="true">https://crownsandonote.github.io/posts/2027/01/kids-winter-gloves-neckwarmer-hotpack-safety/</guid>
+    <pubDate>Sat, 02 Jan 2027 08:00:00 +0900</pubDate>
+    <category>가전·제품 비교</category>
+    <description>어린이 방한 장갑·넥워머·핫팩의 안전 기준 정리. 36개월 미만 안전확인과 아동용 섬유제품 공급자적합성확인 구분, KS K 0941 코드·조임끈 기준(목 조절탭 7.5cm·고정 루프 원주 7.5cm), 온열팩 최고 70°C·저온화상 주의사항, 나이별 안전 매트릭스와 준비물 체크리스트.</description>
   </item>
   <item>
     <title>거제식물원 정글돔 데이터 가이드: 2026년 7월 수요일 휴원 변경·동절기 운영시간·입장료·정글타워 예약</title>
@@ -158,14 +166,6 @@
     <pubDate>Fri, 04 Dec 2026 08:00:00 +0900</pubDate>
     <category>생활·IT 팁</category>
     <description>매달 빠져나가는 휴대폰 요금과 구독료를 12월에 한 번에 점검하는 방법입니다. 선택약정 25% 재가입 조건, 2026년 통합요금제와 데이터 안심옵션, 알뜰폰 프로모션 함정, 유튜브 프리미엄·라이트·뮤직 요금과 넷플릭스 요금제를 공식 자료로 비교했습니다.</description>
-  </item>
-  <item>
-    <title>아이와 겨울 1박 2일 국내여행 3코스 비교: 눈썰매·온천·실내체험 동선과 예산</title>
-    <link>https://crownsandonote.github.io/posts/2026/12/winter-family-trip-3courses/</link>
-    <guid isPermaLink="true">https://crownsandonote.github.io/posts/2026/12/winter-family-trip-3courses/</guid>
-    <pubDate>Fri, 04 Dec 2026 08:00:00 +0900</pubDate>
-    <category>나들이·여행</category>
-    <description>겨울에 아이와 1박 2일로 다녀오기 좋은 국내 코스 세 곳을 동선과 실제 입장료로 비교했습니다. 홍천 비발디파크 스노위랜드와 가평 아침고요수목원, 아산 스파비스와 현충사, 경주월드와 국립경주박물관의 운영시간·요금·예산을 공식 자료로 확인했습니다.</description>
   </item>
 </channel>
 </rss>
